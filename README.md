@@ -2,9 +2,11 @@
 
 <img src="assets/banner.svg" width="100%" alt="Ahmed Berrada, Software and AI engineer" />
 
-<img src="assets/typing.svg" width="780" alt="Apprentice at Siemens Mobility, C++ order books, available September 2027" />
+<img src="assets/typing.svg" width="780" alt="Apprentice at Siemens Mobility, order book engine in Java 21 and C++17, available September 2027" />
 
 <br/>
+
+Software & AI engineer · C++ · Java · Python · low-latency and safety-critical software · Siemens Mobility apprentice · ESIEA 2027 · open to a full-time role in Paris from September 2027
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-berrada-293015257/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-ahmedberrada.com-1f6f8b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.ahmedberrada.com/)
@@ -21,36 +23,20 @@
 <tr>
 <td width="50%" valign="top">
 
-### 📈 [Market_data_pipeline](https://github.com/Ahmed-Berrada/Market_data_pipeline)
-Production-style pipeline for stock and crypto market data: 1-minute OHLCV for 7 stocks, 5-minute prices for 4 crypto assets, continuous aggregates, FastAPI and a Next.js dashboard.
+### ☕ [Order_Book](https://github.com/Ahmed-Berrada/Order_Book)
+Limit order book matching engine in Java 21: price-time priority, write-ahead journal with crash recovery and replay, FIX 4.4 and REST access, JMH and HdrHistogram benchmarks. Engine alone: 191 ns median and 1.8 µs p99 per command on a shared 4 vCPU cloud container (method and caveats in [docs/performance.md](https://github.com/Ahmed-Berrada/Order_Book/blob/main/docs/performance.md)).
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/TimescaleDB-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-[Repository](https://github.com/Ahmed-Berrada/Market_data_pipeline) · [Live demo](https://marketdatapipeline.ahmedberrada.com/)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ [Risk-Monitoring-Dashboard](https://github.com/Ahmed-Berrada/Risk-Monitoring-Dashboard)
-Risk dashboard for a 3-asset portfolio: VaR and CVaR, drawdown, Sharpe and Sortino, GARCH(1,1) volatility forecasts, HMM regime detection, anomaly detection and 4 historical stress scenarios.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-[Repository](https://github.com/Ahmed-Berrada/Risk-Monitoring-Dashboard)
+[Repository](https://github.com/Ahmed-Berrada/Order_Book)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### ⚡ [lob-engine](https://github.com/Ahmed-Berrada/lob-engine)
-Limit order book matching engine in C++17 with price-time priority. 3.46 M operations per second, 163 ns median latency, 996 ns at P99. Unit tests and CI on every push.
+The C++17 prototype of the same idea (archived): price-time priority, O(1) cancel. Reproduced on an i7-10510U (median of 8 runs): 149 ns median, 460 ns at P99, 5.3 M operations per second. CI on every push.
 
 ![C++](https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
@@ -59,10 +45,12 @@ Limit order book matching engine in C++17 with price-time priority. 3.46 M opera
 [Repository](https://github.com/Ahmed-Berrada/lob-engine)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎲 [Monte-Carlo-Option-Pricing](https://github.com/Ahmed-Berrada/Monte-Carlo-Option-Pricing)
-Monte Carlo option pricing under geometric Brownian motion, with GPU acceleration through CUDA (CuPy and Numba).
+Monte Carlo option pricing under geometric Brownian motion: Python loop, NumPy, CuPy and Numba. The honest comparison is the GPU against vectorised NumPy, 16×; the 647× figure is against a pure Python loop.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
@@ -71,8 +59,22 @@ Monte Carlo option pricing under geometric Brownian motion, with GPU acceleratio
 [Repository](https://github.com/Ahmed-Berrada/Monte-Carlo-Option-Pricing)
 
 </td>
+<td width="50%" valign="top">
+
+### 🗣️ [hikaya](https://github.com/Ahmed-Berrada/hikaya)
+Local-first dictation and meeting notes (Rust, Tauri). A fork of [Handy](https://github.com/cjpais/Handy) by CJ Pais, to which I added a learning loop (personal dictionary mined from corrections), meeting notes with a diarized transcript and local LLM summary, English/French support, and an optional self-hosted sync hub.
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+[Repository](https://github.com/Ahmed-Berrada/hikaya)
+
+</td>
 </tr>
 </table>
+
+Other projects: [Risk-Monitoring-Dashboard](https://github.com/Ahmed-Berrada/Risk-Monitoring-Dashboard) (VaR, GARCH and regime detection for a 3-asset portfolio).
 
 <br/>
 
@@ -80,9 +82,9 @@ Monte Carlo option pricing under geometric Brownian motion, with GPU acceleratio
 
 <div align="center">
 
-| ⚡ 3.46 M | ⏱️ 163 ns | 📊 52 | 🪙 11 |
+| ⚡ 5.3 M | ⏱️ 149 ns | 🚀 16× | 👥 9 |
 |:---:|:---:|:---:|:---:|
-| order book ops per second | median matching latency | risk metrics per refresh | stocks and crypto assets tracked |
+| C++ order book ops per second (reproduced) | C++ median matching latency | GPU Monte Carlo vs vectorised NumPy | validators using my Siemens test tool |
 
 </div>
 
@@ -90,7 +92,10 @@ Monte Carlo option pricing under geometric Brownian motion, with GPU acceleratio
 
 ## At Siemens Mobility
 
-Apprentice in validation and automation for CBTC rail signalling radio: Python tooling and automated tests for radio-protocol validation.
+**Software Engineer (apprenticeship)**, Sept 2025 to Aug 2027. 5G radio CBTC modernization of the Crosstown line of the New York City subway; safety-critical software (CENELEC EN 50128).
+
+- Python **CRG Message Generator**: a simulator of onboard and wayside equipment generating byte-exact radio messages (200+ message types, 300+ scenarios), checked by a pytest suite.
+- Robot Framework library used by 9 validators; built with the team the GitLab CI/CD and QEMU/KVM execution environment from scratch.
 
 <br/>
 
