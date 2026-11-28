@@ -36,7 +36,7 @@ Limit order book matching engine in Java 21: price-time priority, write-ahead jo
 <td width="50%" valign="top">
 
 ### ⚡ [lob-engine](https://github.com/Ahmed-Berrada/lob-engine)
-The C++17 prototype of the same idea (archived): price-time priority, O(1) cancel. Reproduced on an i7-10510U (median of 8 runs): 149 ns median, 460 ns at P99, 5.3 M operations per second. CI on every push.
+The C++17 prototype of the same idea (archived): price-time priority, O(1) cancel. Reproduced on an i7-10510U (median of 8 runs): 149 ns median, 460 ns at P99, 5.3 M operations per second. Unit tests run under ASan and UBSan in CI on every push.
 
 ![C++](https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
