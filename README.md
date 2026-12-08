@@ -24,15 +24,28 @@ Software & AI engineer · C++ · Java · Python · low-latency and safety-critic
 <td width="50%" valign="top">
 
 ### ☕ [Order_Book](https://github.com/Ahmed-Berrada/Order_Book)
-Limit order book matching engine in Java 21: price-time priority, write-ahead journal with crash recovery and replay, FIX 4.4 and REST access, JMH and HdrHistogram benchmarks. Engine alone: 191 ns median and 1.8 µs p99 per command on a shared 4 vCPU cloud container (method and caveats in [docs/performance.md](https://github.com/Ahmed-Berrada/Order_Book/blob/main/docs/performance.md)).
+Limit order book matching engine in Java 21: price-time priority, write-ahead journal with crash recovery and replay, FIX 4.4 and REST access, JMH and HdrHistogram benchmarks. Engine alone: 191 ns median, 1.8 µs p99 and about 2.2 M commands per second on a shared 4 vCPU cloud container (method and caveats in [docs/performance.md](https://github.com/Ahmed-Berrada/Order_Book/blob/main/docs/performance.md)).
 
 ![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-[Repository](https://github.com/Ahmed-Berrada/Order_Book)
+[Repository](https://github.com/Ahmed-Berrada/Order_Book) · [Case study](https://www.ahmedberrada.com/work/order-book)
 
 </td>
+<td width="50%" valign="top">
+
+### 📈 [VolArena](https://github.com/Ahmed-Berrada/volarena)
+Live, pre-registered benchmark of realized-volatility forecasts on Bitcoin, Ether and Solana: econometric models (HAR, GARCH) against five time-series foundation models. Every forecast is hash-chained and timestamped by two RFC 3161 authorities before its window opens, then scored with QLIKE. Backtest so far: one hour ahead, all five foundation models beat a seasonal log-HAR on BTC and SOL; one week ahead, none beats a plain log-HAR. Live since 29 November 2026.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+[Repository](https://github.com/Ahmed-Berrada/volarena) · [Live leaderboard](https://ahmed-berrada.github.io/volarena/) · [Case study](https://www.ahmedberrada.com/work/volarena)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### ⚡ [lob-engine](https://github.com/Ahmed-Berrada/lob-engine)
@@ -45,8 +58,6 @@ The C++17 prototype of the same idea (archived): price-time priority, O(1) cance
 [Repository](https://github.com/Ahmed-Berrada/lob-engine)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎲 [Monte-Carlo-Option-Pricing](https://github.com/Ahmed-Berrada/Monte-Carlo-Option-Pricing)
@@ -59,22 +70,10 @@ Monte Carlo option pricing under geometric Brownian motion: Python loop, NumPy, 
 [Repository](https://github.com/Ahmed-Berrada/Monte-Carlo-Option-Pricing)
 
 </td>
-<td width="50%" valign="top">
-
-### 🗣️ [hikaya](https://github.com/Ahmed-Berrada/hikaya)
-Local-first dictation and meeting notes (Rust, Tauri). A fork of [Handy](https://github.com/cjpais/Handy) by CJ Pais, to which I added a learning loop (personal dictionary mined from corrections), meeting notes with a diarized transcript and local LLM summary, English/French support, and an optional self-hosted sync hub.
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-[Repository](https://github.com/Ahmed-Berrada/hikaya)
-
-</td>
 </tr>
 </table>
 
-Other projects: [Risk-Monitoring-Dashboard](https://github.com/Ahmed-Berrada/Risk-Monitoring-Dashboard) (VaR, GARCH and regime detection for a 3-asset portfolio).
+Other projects: [Risk-Monitoring-Dashboard](https://github.com/Ahmed-Berrada/Risk-Monitoring-Dashboard) (VaR, GARCH and regime detection for a 3-asset portfolio) · [Market_data_pipeline](https://github.com/Ahmed-Berrada/Market_data_pipeline) (TimescaleDB, Airflow, FastAPI) · [hikaya](https://github.com/Ahmed-Berrada/hikaya) (local-first dictation and meeting notes in Rust, a fork of [Handy](https://github.com/cjpais/Handy)).
 
 <br/>
 
@@ -104,6 +103,7 @@ Other projects: [Risk-Monitoring-Dashboard](https://github.com/Ahmed-Berrada/Ris
 **Languages**<br/>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
